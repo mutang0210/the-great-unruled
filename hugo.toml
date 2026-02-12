@@ -1,4 +1,12 @@
+baseURL = 'https://mutang0210.github.io/the-great-unruled/'
+languageCode = 'zh-tw'
+title = 'The Great Unruled'
+theme = 'hugo-book'
+
 [module]
-[module.hugoVersion]
-  extended = true
-  min = "0.146.0"
+  [[module.imports]]
+    path = 'github.com/alex-shpak/hugo-book'
+
+[params]
+  BookSection = '*'
+  BookTitle = 'The Great Unruled'
